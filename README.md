@@ -11,7 +11,7 @@ Mashruucani waa bog fudud oo lagu sameeyay **HTML5** iyo **CSS3** si loogu muuji
 
 - Farriin mahadcelin
 - Magaca iyo xogta qofka
-- Sawirka qofka
+- Sawirka qofka sizeka
 
 # 📸 Muuqaalka Mashruuca
 
